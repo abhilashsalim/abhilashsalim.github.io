@@ -78,7 +78,7 @@ Experienced in translating complex offensive security findings into actionable e
 
 * **Email**: [abhilashsalim09@gmail.com](mailto:abhilashsalim09@gmail.com)
 * **LinkedIn**: [linkedin.com/in/abhi-salim](https://linkedin.com/in/abhi-salim)
-* **GitHub**: [github.com/shadowkons](https://github.com/shadowkons)
+* **GitHub**: [github.com/abhilashsalim](https://github.com/abhilashsalim)
 * **Location**: Tamil Nadu, India *(Open to Relocation: Bangalore, Chennai, Kochi)*
 
 ---
